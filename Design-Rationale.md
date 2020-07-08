@@ -6,6 +6,8 @@ Gelukkig kan je op basis van het registratie nummer de bijsluiter achterhalen. V
 
 Zodra de gebruiker de site laadt worden er in de achtergrond “workers” geactiveerd. Deze workers verwerken de screenshots/snapshots tot tekst. Zodra deze geladen zijn wordt de knop om de camera aan te zetten ingeschakeld, zie afbeeldingen hieronder.
 
+
+
 Wanneer de gebruiker op deze knop klikt word er een functie aangeroepen. Deze functie stelt vast welke camera’s de gebruiker allemaal tot zijn/haar beschikking heeft, zie code hier beneden.
 
 function setCameraDevices() {
